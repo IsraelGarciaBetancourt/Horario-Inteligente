@@ -1,0 +1,1299 @@
+Bloque/Sección	NRC	Asignatura	Créditos	Docente	Horario de Clases	Campus	Estatus	Asistencia	Secciones ligadas	Agregar	
+AAI	47829	ENGLISH COURSE 3	3		
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:00 - 14:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:45 - 15:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+15:40 - 16:24 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+16:25 - 17:09 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+REMOTA
+
+Agregar
+BAI	47833	ENGLISH COURSE 3	3	ALARCON, PORRAS, CARLA MILAGROS (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:00 - 14:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:45 - 15:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+15:40 - 16:24 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+16:25 - 17:09 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:00 - 14:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:45 - 15:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+REMOTA
+
+Agregar
+BBI	47856	ENGLISH COURSE 3	3	PERALES, CARDENAS, ELBA MARITZA (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:00 - 19:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:45 - 20:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+20:30 - 21:14 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+21:15 - 21:59 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+Presenta cruce de horario	REMOTA
+
+Agregar
+CAI	47826	ENGLISH COURSE 3	3		
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:00 - 14:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:45 - 15:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+15:40 - 16:24 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+16:25 - 17:09 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+Presenta cruce de horario	REMOTA
+
+Agregar
+DAI	47848	ENGLISH COURSE 3	3	GARCIA, MALAGA, DIANA FIORELLA (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:00 - 07:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:45 - 08:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:00 - 07:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:45 - 08:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+08:40 - 09:24 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+09:25 - 10:09 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+REMOTA
+
+Agregar
+EAI	47835	ENGLISH COURSE 3	3	ALARCON, PORRAS, CARLA MILAGROS (Principal)
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:00 - 14:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:45 - 15:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+15:40 - 16:24 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+16:25 - 17:09 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+15:40 - 16:24 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+16:25 - 17:09 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	44 de 45 lugares disponibles.
+Presenta cruce de horario	REMOTA
+
+Agregar
+HAC	47851	ENGLISH COURSE 3	3	GARCIA, MALAGA, DIANA FIORELLA (Principal)
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:00 - 07:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:45 - 08:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+08:40 - 09:24 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+09:25 - 10:09 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+12:00 - 12:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+12:45 - 13:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+REMOTA
+
+Agregar
+IAI	47832	ENGLISH COURSE 3	3		
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:00 - 19:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:45 - 20:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+Presenta cruce de horario	REMOTA
+
+Agregar
+JAC	47852	ENGLISH COURSE 3	3	GARCIA, MALAGA, DIANA FIORELLA (Principal)
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+10:20 - 11:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+11:05 - 11:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+12:00 - 12:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+12:45 - 13:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+12:00 - 12:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+12:45 - 13:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+REMOTA
+
+Agregar
+KAI	47842	ENGLISH COURSE 3	3	ALARCON, PORRAS, CARLA MILAGROS (Principal)
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:00 - 14:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:45 - 15:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+15:40 - 16:24 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+16:25 - 17:09 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+Presenta cruce de horario	REMOTA
+
+Agregar
+LAS	41490	ENGLISH COURSE 3	3	FAJARDO, CAYHUALLA, JUAN ALBERTO (Principal)
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:00 - 14:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Domingo
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+11:10 - 11:54 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Domingo
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+12:40 - 13:24 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:45 - 15:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Domingo
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+11:55 - 12:39 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Domingo
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+13:25 - 14:09 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	50 de 50 lugares disponibles.
+REMOTA
+
+Agregar
+LBS	41493	ENGLISH COURSE 3	3	FAJARDO, CAYHUALLA, JUAN ALBERTO (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+20:30 - 21:14 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:50 - 19:34 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+20:20 - 21:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+21:15 - 21:59 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:35 - 20:19 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+21:05 - 21:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	50 de 50 lugares disponibles.
+Presenta cruce de horario	REMOTA
+
+Agregar
+MAI	47841	ENGLISH COURSE 3	3	ALARCON, PORRAS, CARLA MILAGROS (Principal)
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+15:40 - 16:24 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+16:25 - 17:09 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	43 de 45 lugares disponibles.
+REMOTA
+
+Agregar
+NAI	47836	ENGLISH COURSE 3	3	ALARCON, PORRAS, CARLA MILAGROS (Principal)
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:00 - 14:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:45 - 15:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:00 - 19:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:45 - 20:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+Presenta cruce de horario	REMOTA
+
+Agregar
+ÑAC	47849	ENGLISH COURSE 3	3	GARCIA, MALAGA, DIANA FIORELLA (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+08:40 - 09:24 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+09:25 - 10:09 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+10:20 - 11:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+11:05 - 11:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+10:20 - 11:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+11:05 - 11:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+REMOTA
+
+Agregar
+QAS	41492	ENGLISH COURSE 3	3	FAJARDO, CAYHUALLA, JUAN ALBERTO (Principal)
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+15:40 - 16:24 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:10 - 17:54 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+16:25 - 17:09 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:55 - 18:39 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	50 de 50 lugares disponibles.
+Presenta cruce de horario	REMOTA
+
+Agregar
+RAS	41491	ENGLISH COURSE 3	3	FAJARDO, CAYHUALLA, JUAN ALBERTO (Principal)
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:00 - 19:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:00 - 07:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+08:40 - 09:24 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:45 - 20:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:45 - 08:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+09:25 - 10:09 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	50 de 50 lugares disponibles.
+REMOTA
+
+Agregar
+TAS	41489	ENGLISH COURSE 3	3	FAJARDO, CAYHUALLA, JUAN ALBERTO (Principal)
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+20:30 - 21:14 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Domingo
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+08:00 - 08:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Domingo
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+09:30 - 10:14 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+21:15 - 21:59 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Domingo
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+08:45 - 09:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Domingo
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+10:15 - 10:59 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	50 de 50 lugares disponibles.
+REMOTA
+
+Agregar
+TBS	41494	ENGLISH COURSE 3	3	FAJARDO, CAYHUALLA, JUAN ALBERTO (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:00 - 19:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+10:20 - 11:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+12:00 - 12:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:45 - 20:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+11:05 - 11:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+12:45 - 13:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	50 de 50 lugares disponibles.
+Presenta cruce de horario	REMOTA
+
+Agregar
+VAI	47845	ENGLISH COURSE 3	3	ROMERO, VILLAR, CARLOS ANTHONY (Principal)
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+10:20 - 11:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+11:05 - 11:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+12:00 - 12:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+12:45 - 13:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+10:20 - 11:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+11:05 - 11:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+REMOTA
+
+Agregar
+WAC	47846	ENGLISH COURSE 3	3	ROMERO, VILLAR, CARLOS ANTHONY (Principal)
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:00 - 07:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:45 - 08:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+08:40 - 09:24 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+09:25 - 10:09 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+08:40 - 09:24 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+09:25 - 10:09 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+Presenta cruce de horario	REMOTA
+
+Agregar
+YAC	47855	ENGLISH COURSE 3	3	PERALES, CARDENAS, ELBA MARITZA (Principal)
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:00 - 19:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:45 - 20:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+20:30 - 21:14 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+21:15 - 21:59 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+REMOTA
+
+Agregar

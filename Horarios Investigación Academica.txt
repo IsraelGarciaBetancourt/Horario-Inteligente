@@ -1,0 +1,1701 @@
+Bloque/Sección	NRC	Asignatura	Créditos	Docente	Horario de Clases	Campus	Estatus	Asistencia	Secciones ligadas	Agregar	
+AAI	48050	INVESTIGACIÓN ACADÉMICA	3	BULEGE, GUTIERREZ, WILFREDO (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	44 de 44 lugares disponibles.
+Presenta cruce de horario
+LIGADAS
+REMOTA
+
+Ver ligados
+AA1	48044	INVESTIGACIÓN ACADÉMICA	0	BULEGE, GUTIERREZ, WILFREDO (Principal)
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+12:00 - 12:44 Tipo: CLASE Edificio: PABELLON C - HYO - SAN CARLOS Salón: C503 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+12:45 - 13:29 Tipo: CLASE Edificio: PABELLON C - HYO - SAN CARLOS Salón: C503 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+Presenta cruce de horario
+LIGADAS
+FÍSICA
+
+Ver ligados
+ABI	49023	INVESTIGACIÓN ACADÉMICA	3	ORTEGA, RÉVOLO, DANIELA ISABEL DAYAN (Principal)
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+AB1	49000	INVESTIGACIÓN ACADÉMICA	0	ORTEGA, RÉVOLO, DANIELA ISABEL DAYAN (Principal)
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+12:00 - 12:44 Tipo: CLASE Edificio: PABELLON C - HYO - SAN CARLOS Salón: C503 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+12:45 - 13:29 Tipo: CLASE Edificio: PABELLON C - HYO - SAN CARLOS Salón: C503 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+Presenta cruce de horario
+LIGADAS
+FÍSICA
+
+Ver ligados
+BAI	48051	INVESTIGACIÓN ACADÉMICA	3	BULEGE, GUTIERREZ, WILFREDO (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:00 - 19:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:45 - 20:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	43 de 44 lugares disponibles.
+Presenta cruce de horario
+LIGADAS
+REMOTA
+
+Ver ligados
+BA1	48045	INVESTIGACIÓN ACADÉMICA	0	BULEGE, GUTIERREZ, WILFREDO (Principal)
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:00 - 14:44 Tipo: CLASE Edificio: PABELLON H - HYO - SAN CARLOS Salón: H303 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:45 - 15:29 Tipo: CLASE Edificio: PABELLON H - HYO - SAN CARLOS Salón: H303 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	44 de 45 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+BBI	49096	INVESTIGACIÓN ACADÉMICA	3	CONDORI, APAZA, MARISOL (Principal)
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+15:40 - 16:24 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+16:25 - 17:09 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+BB1	49024	INVESTIGACIÓN ACADÉMICA	0	CONDORI, APAZA, MARISOL (Principal)
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:00 - 19:44 Tipo: CLASE Edificio: PABELLON H - HYO - SAN CARLOS Salón: H107 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:45 - 20:29 Tipo: CLASE Edificio: PABELLON H - HYO - SAN CARLOS Salón: H107 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+CAI	48049	INVESTIGACIÓN ACADÉMICA	3	BULEGE, GUTIERREZ, WILFREDO (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+15:40 - 16:24 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+16:25 - 17:09 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	44 de 44 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+CA1	48041	INVESTIGACIÓN ACADÉMICA	0	BULEGE, GUTIERREZ, WILFREDO (Principal)
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:00 - 07:44 Tipo: CLASE Edificio: PABELLON H - HYO - SAN CARLOS Salón: H105 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:45 - 08:29 Tipo: CLASE Edificio: PABELLON H - HYO - SAN CARLOS Salón: H105 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+CBI	49022	INVESTIGACIÓN ACADÉMICA	3	ORTEGA, RÉVOLO, DANIELA ISABEL DAYAN (Principal)
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+15:40 - 16:24 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+16:25 - 17:09 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	39 de 39 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+CB1	48992	INVESTIGACIÓN ACADÉMICA	0	ORTEGA, RÉVOLO, DANIELA ISABEL DAYAN (Principal)
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+10:20 - 11:04 Tipo: CLASE Edificio: PABELLON H - HYO - SAN CARLOS Salón: H304 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+11:05 - 11:49 Tipo: CLASE Edificio: PABELLON H - HYO - SAN CARLOS Salón: H304 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	39 de 39 lugares disponibles.
+Presenta cruce de horario
+LIGADAS
+FÍSICA
+
+Ver ligados
+DAC	47897	INVESTIGACIÓN ACADÉMICA	3	HINOSTROZA, BASTIDAS, LUIS ANGEL (Principal)
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+20:30 - 21:14 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+21:15 - 21:59 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+Presenta cruce de horario
+LIGADAS
+REMOTA
+
+Ver ligados
+DA1	47894	INVESTIGACIÓN ACADÉMICA	0	HINOSTROZA, BASTIDAS, LUIS ANGEL (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+08:40 - 09:24 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: G502 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+09:25 - 10:09 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: G502 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+EAI	47870	INVESTIGACIÓN ACADÉMICA	3	ROMERO, ALVAREZ, JORGE ALBERTO (Principal)
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	44 de 44 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+EA1	47861	INVESTIGACIÓN ACADÉMICA	0	ROMERO, ALVAREZ, JORGE ALBERTO (Principal)
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:00 - 07:44 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: G806-B Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:45 - 08:29 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: G806-B Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	44 de 44 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+EBI	49101	INVESTIGACIÓN ACADÉMICA	3	CONDORI, APAZA, MARISOL (Principal)
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:00 - 19:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:45 - 20:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	36 de 36 lugares disponibles.
+Presenta cruce de horario
+LIGADAS
+REMOTA
+
+Ver ligados
+EB1	49026	INVESTIGACIÓN ACADÉMICA	0	CONDORI, APAZA, MARISOL (Principal)
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:00 - 19:44 Tipo: CLASE Edificio: PABELLON H - HYO - SAN CARLOS Salón: H804 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:45 - 20:29 Tipo: CLASE Edificio: PABELLON H - HYO - SAN CARLOS Salón: H804 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	36 de 36 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+FAS	48089	INVESTIGACIÓN ACADÉMICA	3	SARMIENTO, CORNEJO, MARCO ANTONIO (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+20:30 - 21:14 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+21:15 - 21:59 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+Presenta cruce de horario
+LIGADAS
+REMOTA
+
+Ver ligados
+FA1	48083	INVESTIGACIÓN ACADÉMICA	0	SARMIENTO, CORNEJO, MARCO ANTONIO (Principal)
+Domingo
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+12:40 - 13:24 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: G701 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Domingo
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+13:25 - 14:09 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: G701 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+HAC	47898	INVESTIGACIÓN ACADÉMICA	3	CAMARGO, HINOSTROZA, STEVE DANN (Principal)
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+20:30 - 21:14 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+21:15 - 21:59 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+HA1	47892	INVESTIGACIÓN ACADÉMICA	0	CAMARGO, HINOSTROZA, STEVE DANN (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: G701 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: G701 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+Presenta cruce de horario
+LIGADAS
+FÍSICA
+
+Ver ligados
+IAI	48052	INVESTIGACIÓN ACADÉMICA	3	BULEGE, GUTIERREZ, WILFREDO (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+20:30 - 21:14 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+21:15 - 21:59 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	40 de 40 lugares disponibles.
+Presenta cruce de horario
+LIGADAS
+REMOTA
+
+Ver ligados
+IA1	48046	INVESTIGACIÓN ACADÉMICA	0	BULEGE, GUTIERREZ, WILFREDO (Principal)
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: CLASE Edificio: PABELLON C - HYO - SAN CARLOS Salón: C203 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: CLASE Edificio: PABELLON C - HYO - SAN CARLOS Salón: C203 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	40 de 40 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+IBI	49098	INVESTIGACIÓN ACADÉMICA	3	CONDORI, APAZA, MARISOL (Principal)
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+IB1	49025	INVESTIGACIÓN ACADÉMICA	0	CONDORI, APAZA, MARISOL (Principal)
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+20:30 - 21:14 Tipo: CLASE Edificio: PABELLON H - HYO - SAN CARLOS Salón: H502 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+21:15 - 21:59 Tipo: CLASE Edificio: PABELLON H - HYO - SAN CARLOS Salón: H502 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+JAC	48085	INVESTIGACIÓN ACADÉMICA	3	SARMIENTO, CORNEJO, MARCO ANTONIO (Principal)
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:00 - 19:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:45 - 20:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+JA1	48079	INVESTIGACIÓN ACADÉMICA	0	SARMIENTO, CORNEJO, MARCO ANTONIO (Principal)
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:00 - 14:44 Tipo: CLASE Edificio: PABELLON I - HYO - SAN CARLOS Salón: I102 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:45 - 15:29 Tipo: CLASE Edificio: PABELLON I - HYO - SAN CARLOS Salón: I102 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	50 de 50 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+KAI	47877	INVESTIGACIÓN ACADÉMICA	3	ROMERO, ALVAREZ, JORGE ALBERTO (Principal)
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	44 de 44 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+KA1	47866	INVESTIGACIÓN ACADÉMICA	0	ROMERO, ALVAREZ, JORGE ALBERTO (Principal)
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+12:00 - 12:44 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: G806-B Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+12:45 - 13:29 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: G806-B Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	44 de 44 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+LAS	44779	INVESTIGACIÓN ACADÉMICA	3	COLACHAGUA, OBANDO, JULIO CESAR (Principal)
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+10:20 - 11:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+11:05 - 11:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	46 de 46 lugares disponibles.
+Presenta cruce de horario
+LIGADAS
+REMOTA
+
+Ver ligados
+LA1	44762	INVESTIGACIÓN ACADÉMICA	0	COLACHAGUA, OBANDO, JULIO CESAR (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+15:40 - 16:24 Tipo: CLASE Edificio: PABELLON D - HYO - SAN CARLOS Salón: D301 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+16:25 - 17:09 Tipo: CLASE Edificio: PABELLON D - HYO - SAN CARLOS Salón: D301 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	46 de 46 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+LDS	44767	INVESTIGACIÓN ACADÉMICA	3	COLACHAGUA, OBANDO, JULIO CESAR (Principal)
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+15:40 - 16:24 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+16:25 - 17:09 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	46 de 46 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+LD1	44768	INVESTIGACIÓN ACADÉMICA	0	COLACHAGUA, OBANDO, JULIO CESAR (Principal)
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: GS02 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: GS02 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	46 de 46 lugares disponibles.
+Presenta cruce de horario
+LIGADAS
+FÍSICA
+
+Ver ligados
+MAI	47876	INVESTIGACIÓN ACADÉMICA	3	ROMERO, ALVAREZ, JORGE ALBERTO (Principal)
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:00 - 19:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:45 - 20:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	44 de 44 lugares disponibles.
+Presenta cruce de horario
+LIGADAS
+REMOTA
+
+Ver ligados
+MA1	47863	INVESTIGACIÓN ACADÉMICA	0	ROMERO, ALVAREZ, JORGE ALBERTO (Principal)
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+10:20 - 11:04 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: G806-B Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+11:05 - 11:49 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: G806-B Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	44 de 44 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+NAI	47872	INVESTIGACIÓN ACADÉMICA	3	ROMERO, ALVAREZ, JORGE ALBERTO (Principal)
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+15:40 - 16:24 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+16:25 - 17:09 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	44 de 44 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+NA1	47862	INVESTIGACIÓN ACADÉMICA	0	ROMERO, ALVAREZ, JORGE ALBERTO (Principal)
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+08:40 - 09:24 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: G806-B Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+09:25 - 10:09 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: G806-B Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	44 de 44 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+NBI	49102	INVESTIGACIÓN ACADÉMICA	3	CONDORI, APAZA, MARISOL (Principal)
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+20:30 - 21:14 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+21:15 - 21:59 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	44 de 44 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+NB1	49027	INVESTIGACIÓN ACADÉMICA	0	CONDORI, APAZA, MARISOL (Principal)
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+20:30 - 21:14 Tipo: CLASE Edificio: PABELLON H - HYO - SAN CARLOS Salón: H405 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+21:15 - 21:59 Tipo: CLASE Edificio: PABELLON H - HYO - SAN CARLOS Salón: H405 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	44 de 44 lugares disponibles.
+Presenta cruce de horario
+LIGADAS
+FÍSICA
+
+Ver ligados
+ÑAC	48084	INVESTIGACIÓN ACADÉMICA	3	SARMIENTO, CORNEJO, MARCO ANTONIO (Principal)
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+ÑA1	48078	INVESTIGACIÓN ACADÉMICA	0	SARMIENTO, CORNEJO, MARCO ANTONIO (Principal)
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: CLASE Edificio: PABELLON H - HYO - SAN CARLOS Salón: H303 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: CLASE Edificio: PABELLON H - HYO - SAN CARLOS Salón: H303 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+Presenta cruce de horario
+LIGADAS
+FÍSICA
+
+Ver ligados
+OAS	49020	INVESTIGACIÓN ACADÉMICA	3	ORTEGA, RÉVOLO, DANIELA ISABEL DAYAN (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:00 - 14:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:45 - 15:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+OA1	48989	INVESTIGACIÓN ACADÉMICA	0	ORTEGA, RÉVOLO, DANIELA ISABEL DAYAN (Principal)
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:00 - 07:44 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: G702 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:45 - 08:29 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: G702 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+PAC	48088	INVESTIGACIÓN ACADÉMICA	3	SARMIENTO, CORNEJO, MARCO ANTONIO (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:00 - 19:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:45 - 20:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+Presenta cruce de horario
+LIGADAS
+REMOTA
+
+Ver ligados
+PA1	48082	INVESTIGACIÓN ACADÉMICA	0	SARMIENTO, CORNEJO, MARCO ANTONIO (Principal)
+Domingo
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+11:10 - 11:54 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: G701 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Domingo
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+11:55 - 12:39 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: G701 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+SAI	47895	INVESTIGACIÓN ACADÉMICA	3	HINOSTROZA, BASTIDAS, LUIS ANGEL (Principal)
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:00 - 19:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+19:45 - 20:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+SA1	47882	INVESTIGACIÓN ACADÉMICA	0	HINOSTROZA, BASTIDAS, LUIS ANGEL (Principal)
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:00 - 07:44 Tipo: CLASE Edificio: PABELLON H - HYO - SAN CARLOS Salón: H103 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:45 - 08:29 Tipo: CLASE Edificio: PABELLON H - HYO - SAN CARLOS Salón: H103 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+SBI	49021	INVESTIGACIÓN ACADÉMICA	3	ORTEGA, RÉVOLO, DANIELA ISABEL DAYAN (Principal)
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:00 - 14:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:45 - 15:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	39 de 39 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+SB1	48990	INVESTIGACIÓN ACADÉMICA	0	ORTEGA, RÉVOLO, DANIELA ISABEL DAYAN (Principal)
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+08:40 - 09:24 Tipo: CLASE Edificio: PABELLON H - HYO - SAN CARLOS Salón: H407 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Sábado
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+09:25 - 10:09 Tipo: CLASE Edificio: PABELLON H - HYO - SAN CARLOS Salón: H407 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	39 de 39 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+TAS	44753	INVESTIGACIÓN ACADÉMICA	3	COLACHAGUA, OBANDO, JULIO CESAR (Principal)
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+10:20 - 11:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+11:05 - 11:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 46 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+TA1	44754	INVESTIGACIÓN ACADÉMICA	0	COLACHAGUA, OBANDO, JULIO CESAR (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:00 - 07:44 Tipo: CLASE Edificio: PABELLON H - HYO - SAN CARLOS Salón: H202 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:45 - 08:29 Tipo: CLASE Edificio: PABELLON H - HYO - SAN CARLOS Salón: H202 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 46 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+TBS	44755	INVESTIGACIÓN ACADÉMICA	3	COLACHAGUA, OBANDO, JULIO CESAR (Principal)
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+12:00 - 12:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+12:45 - 13:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	46 de 46 lugares disponibles.
+Presenta cruce de horario
+LIGADAS
+REMOTA
+
+Ver ligados
+TB1	44756	INVESTIGACIÓN ACADÉMICA	0	COLACHAGUA, OBANDO, JULIO CESAR (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+08:40 - 09:24 Tipo: CLASE Edificio: PABELLON D - HYO - SAN CARLOS Salón: D502 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+09:25 - 10:09 Tipo: CLASE Edificio: PABELLON D - HYO - SAN CARLOS Salón: D502 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	46 de 46 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+TCS	44757	INVESTIGACIÓN ACADÉMICA	3	COLACHAGUA, OBANDO, JULIO CESAR (Principal)
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:00 - 14:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Martes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:45 - 15:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	46 de 46 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+TC1	44758	INVESTIGACIÓN ACADÉMICA	0	COLACHAGUA, OBANDO, JULIO CESAR (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+10:20 - 11:04 Tipo: CLASE Edificio: PABELLON D - HYO - SAN CARLOS Salón: D502 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+11:05 - 11:49 Tipo: CLASE Edificio: PABELLON D - HYO - SAN CARLOS Salón: D502 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	46 de 46 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+TDS	44759	INVESTIGACIÓN ACADÉMICA	3	COLACHAGUA, OBANDO, JULIO CESAR (Principal)
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:00 - 07:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:45 - 08:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	46 de 46 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+TD1	44760	INVESTIGACIÓN ACADÉMICA	0	COLACHAGUA, OBANDO, JULIO CESAR (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+12:00 - 12:44 Tipo: CLASE Edificio: PABELLON D - HYO - SAN CARLOS Salón: D502 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+12:45 - 13:29 Tipo: CLASE Edificio: PABELLON D - HYO - SAN CARLOS Salón: D502 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	46 de 46 lugares disponibles.
+Presenta cruce de horario
+LIGADAS
+FÍSICA
+
+Ver ligados
+TES	44761	INVESTIGACIÓN ACADÉMICA	3	COLACHAGUA, OBANDO, JULIO CESAR (Principal)
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+08:40 - 09:24 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+09:25 - 10:09 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	46 de 46 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+TE1	44778	INVESTIGACIÓN ACADÉMICA	0	COLACHAGUA, OBANDO, JULIO CESAR (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:00 - 14:44 Tipo: CLASE Edificio: PABELLON D - HYO - SAN CARLOS Salón: D401 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:45 - 15:29 Tipo: CLASE Edificio: PABELLON D - HYO - SAN CARLOS Salón: D401 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	46 de 46 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+UAC	48086	INVESTIGACIÓN ACADÉMICA	3	SARMIENTO, CORNEJO, MARCO ANTONIO (Principal)
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+20:30 - 21:14 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+21:15 - 21:59 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+UA1	48080	INVESTIGACIÓN ACADÉMICA	0	SARMIENTO, CORNEJO, MARCO ANTONIO (Principal)
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+15:40 - 16:24 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: G806 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+16:25 - 17:09 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: G806 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	29 de 29 lugares disponibles.
+Presenta cruce de horario
+LIGADAS
+FÍSICA
+
+Ver ligados
+VAI	47879	INVESTIGACIÓN ACADÉMICA	3	ROMERO, ALVAREZ, JORGE ALBERTO (Principal)
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+15:40 - 16:24 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+16:25 - 17:09 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+VA1	47867	INVESTIGACIÓN ACADÉMICA	0	ROMERO, ALVAREZ, JORGE ALBERTO (Principal)
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:45 - 15:29 Tipo: CLASE Edificio: PABELLON D - HYO - SAN CARLOS Salón: D504 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Viernes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:00 - 14:44 Tipo: CLASE Edificio: PABELLON D - HYO - SAN CARLOS Salón: D504 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+WAC	48047	INVESTIGACIÓN ACADÉMICA	3	BULEGE, GUTIERREZ, WILFREDO (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:00 - 14:44 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+14:45 - 15:29 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	44 de 44 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+WA1	48040	INVESTIGACIÓN ACADÉMICA	0	BULEGE, GUTIERREZ, WILFREDO (Principal)
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+08:40 - 09:24 Tipo: CLASE Edificio: PABELLON C - HYO - SAN CARLOS Salón: C503 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Miércoles
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+09:25 - 10:09 Tipo: CLASE Edificio: PABELLON C - HYO - SAN CARLOS Salón: C503 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+XAC	47896	INVESTIGACIÓN ACADÉMICA	3	HINOSTROZA, BASTIDAS, LUIS ANGEL (Principal)
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Lunes
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+REMOTA
+
+Ver ligados
+XA1	47883	INVESTIGACIÓN ACADÉMICA	0	HINOSTROZA, BASTIDAS, LUIS ANGEL (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:45 - 08:29 Tipo: CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+07:00 - 07:44 Tipo: CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
+YAC	48087	INVESTIGACIÓN ACADÉMICA	3	SARMIENTO, CORNEJO, MARCO ANTONIO (Principal)
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+17:20 - 18:04 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Jueves
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+18:05 - 18:49 Tipo: VIDEO CLASE Edificio: Ninguno Salón: Ninguno Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+Presenta cruce de horario
+LIGADAS
+REMOTA
+
+Ver ligados
+YA1	48081	INVESTIGACIÓN ACADÉMICA	0	SARMIENTO, CORNEJO, MARCO ANTONIO (Principal)
+Domingo
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+09:30 - 10:14 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: G701 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+Domingo
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+10:15 - 10:59 Tipo: CLASE Edificio: PABELLON G - HYO - SAN CARLOS Salón: G701 Fecha de inicio: 17-Ago-2026 Fecha de fin: 06-Dic-2026
+SEDE HUANCAYO	45 de 45 lugares disponibles.
+LIGADAS
+FÍSICA
+
+Ver ligados
